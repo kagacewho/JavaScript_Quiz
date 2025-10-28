@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div id="start-block" class="block active">
+            <h1>Quiz Game</h1>
+            <div class="input-group">
+                <label for="player-name">Введите ваше имя:</label>
+                <input type="text" id="player-name" placeholder="Ваше имя">
+            </div>
+            <button id="start-btn">Начать викторину</button>
+        </div>
+
+        <div id="quiz-block" class="block">
+            <div class="quiz-header">
+                <div class="timer">Время: <span id="time">30</span>с</div>
+                <div class="question-count">Вопрос <span id="current-question">1</span>/10</div>
+            </div>
+            <h2 id="question-text"></h2>
+            <div id="answers-container"></div>
+            <button id="next-btn" class="btn-hidden">Следующий вопрос</button>
+        </div>
+
+        <div id="result-block" class="block">
+            <h1>Game Over</h1>
+            <div class="score-section">
+                <h2>Score</h2>
+                <div id="final-score"></div>
+            </div>
+            <div class="buttons">
+                <button id="try-again-btn">Try Again</button>
+                <button id="quit-btn">Quit</button>
+            </div>
+            <div class="rating-section">
+                <h3>Рейтинг игроков</h3>
+                <ul id="players-list"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
